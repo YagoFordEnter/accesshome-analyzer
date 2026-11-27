@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://yago-silva-ads.github.io/accesshome-analyzer/docs"><strong>🔗 Abrir o dashboard interativo</strong></a> ·
+  <a href="https://yago-silva-ads.github.io/accesshome-analyzer"><strong>🔗 Abrir o dashboard interativo</strong></a> ·
   <a href="#-instalação">Instalação</a> ·
   <a href="#-uso">Uso</a> ·
   <a href="#-resultados-da-pesquisa">Resultados</a> ·
