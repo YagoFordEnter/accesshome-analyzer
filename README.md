@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yago-silva-ads/accesshome-analyzer/actions"><img src="https://github.com/yago-silva-ads/accesshome-analyzer/actions/workflows/ci.yml/badge.svg" alt="Status do CI/CD"></a>
+  <a href="https://github.com/yagofordenter/accesshome-analyzer/actions"><img src="https://github.com/yagofordenter/accesshome-analyzer/actions/workflows/ci.yml/badge.svg" alt="Status do CI/CD"></a>
   <img src="https://img.shields.io/badge/python-3.12-063A68" alt="Python 3.12">
   <img src="https://img.shields.io/badge/WCAG-2.1%20A%2FAA-ED7D01" alt="WCAG 2.1, níveis A e AA">
   <img src="https://img.shields.io/badge/axe--core-Playwright-7C6DA3" alt="axe-core com Playwright">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://yago-silva-ads.github.io/accesshome-analyzer/docs"><strong>🔗 Abrir o dashboard interativo</strong></a> ·
+  <a href="https://yagofordenter.github.io/accesshome-analyzer/docs/"><strong>🔗 Abrir o dashboard interativo</strong></a> ·
   <a href="#-instalação">Instalação</a> ·
   <a href="#-uso">Uso</a> ·
   <a href="#-resultados-da-pesquisa">Resultados</a> ·
@@ -69,7 +69,7 @@ Plataformas avaliadas: **Home Assistant**, **openHAB** e **SharpTools**. A ferra
 **Pré-requisitos:** Python 3.12 ou superior e Git.
 
 ```bash
-git clone https://github.com/yago-silva-ads/accesshome-analyzer.git
+git clone https://github.com/yagofordenter/accesshome-analyzer.git
 cd accesshome-analyzer
 
 python -m venv .venv
@@ -183,7 +183,7 @@ Os testes foram feitos em agosto de 2026, no Google Chrome e no Windows 11, com 
 
 Os resultados consolidados estão em um dashboard publicado no GitHub Pages:
 
-**🔗 [yago-silva-ads.github.io/accesshome-analyzer/docs](https://yago-silva-ads.github.io/accesshome-analyzer/docs/)**
+**🔗 [yagofordenter.github.io/accesshome-analyzer/docs](https://yagofordenter.github.io/accesshome-analyzer/docs/)**
 
 O dashboard apresenta:
 
@@ -268,7 +268,7 @@ Este software é parte integrante da pesquisa:
 ## 👤 Autor
 
 **Yago Santos Silva**, Centro Universitário Senac (Campus Santo Amaro).
-Orientação: *[nome do(a) orientador(a)]*
+Orientação: *Claudia Bianchi Progetti*
 
 ## 📄 Licença
 
